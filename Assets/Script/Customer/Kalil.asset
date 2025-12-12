@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0edc848d6d51af43b203fb05bddbebf, type: 3}
+  m_Name: Kalil
+  m_EditorClassIdentifier: 
+  customerName: Kalil
+  portrait: {fileID: 21300000, guid: 63facae0d3230064dbe0b00440a7cd99, type: 3}
+  wait: {fileID: 21300000, guid: 78a0c7f36440c88488af3feb4412d229, type: 3}
+  success: {fileID: 21300000, guid: 6613b63b36fe8ca458f69422c771e434, type: 3}
+  fail: {fileID: 21300000, guid: 8f5d19632029bf44fb1201c1891b97ee, type: 3}
+  greetingLines:
+  - "Evening\u2026 I could use something gentle"
+  - "The day\u2019s been heavier than it should be"
+  - "I don\u2019t know what I\u2019m craving"
+  - "Maybe you\u2019ll figure it out before I do"
+  farewellSuccessLines:
+  - "That was\u2026 nice. I feel lighter already. Thank you"
+  - You always know how to make the edges of the day softer
+  - "Exactly what I needed. I appreciate it\u2014more than it looks"
+  farewellFailLines:
+  - "Hmm\u2026 It\u2019s alright, but it didn\u2019t quite settle with me"
+  - "Maybe I asked wrong\u2026 or maybe the drink wasn\u2019t for tonight"
+  - "It\u2019s okay. I\u2019ll try something else next time"

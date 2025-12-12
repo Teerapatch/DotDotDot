@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0edc848d6d51af43b203fb05bddbebf, type: 3}
+  m_Name: Cora
+  m_EditorClassIdentifier: 
+  customerName: Cora
+  portrait: {fileID: 21300000, guid: 27fbfa92cfbf5ea41904cdd1100c6c21, type: 3}
+  wait: {fileID: 21300000, guid: fa41697799af7fc45848068459135065, type: 3}
+  success: {fileID: 21300000, guid: e674922cac366214c8792fcab8f42e68, type: 3}
+  fail: {fileID: 21300000, guid: 28a064b2ec5e8634e9a31944d1ef3ce5, type: 3}
+  greetingLines:
+  - Alright, bartender. Impress me
+  - "I\u2019m in the mood for a little chaos"
+  - "If the drink doesn\u2019t bite back, I\u2019m sending it back. Fair warning"
+  farewellSuccessLines:
+  - "Oh, that\u2019s good. Sharp. Just how I like it"
+  - "Finally, someone who actually understands what \u2018strong\u2019 means"
+  - "You delivered. I\u2019ll admit it this once\u2014nice job"
+  farewellFailLines:
+  - Nope. Too soft. I could drink water for the same effect
+  - Try again next time. I need punch, not a pat on the head
+  - "I\u2019ll forgive you just this once. But only because I\u2019m in a decent
+    mood"

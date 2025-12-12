@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b15dff0dd17785140ae4823953e661f2, type: 3}
+  m_Name: CloudLantern
+  m_EditorClassIdentifier: 
+  _name: CloudLantern
+  description: "Soft, airy, and floral\u2014like holding a glowing lantern drifting
+    upward into a blue sky."
+  moods: 01000000
+  requiredIngredients:
+  - ingredient: {fileID: 11400000, guid: 2952d434917077342a157deaad96bb87, type: 2}
+    amount: 1
+  - ingredient: {fileID: 11400000, guid: 97b44f1237ba048478cce7bfd6c4022e, type: 2}
+    amount: 3
+  - ingredient: {fileID: 11400000, guid: f189aa1dc5a1ea5478464e48830fdd24, type: 2}
+    amount: 4
+  - ingredient: {fileID: 11400000, guid: 1ade7a60131f75b49972c3e8d6ee8cbc, type: 2}
+    amount: 2
+  requiresOnTheRocks: 0
+  resultSprite: {fileID: 21300000, guid: 6cf60760eb33043439058f92523187b6, type: 3}
+  banner: {fileID: 21300000, guid: c958006c445af1541835bb60e0e48bb2, type: 3}

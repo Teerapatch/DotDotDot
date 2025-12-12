@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0edc848d6d51af43b203fb05bddbebf, type: 3}
+  m_Name: Lucas
+  m_EditorClassIdentifier: 
+  customerName: Lucas
+  portrait: {fileID: 21300000, guid: dec10f648ce781a459d3a62bfc1e7b54, type: 3}
+  wait: {fileID: 21300000, guid: 0d3c5e1840e810a4d90b504c9217b166, type: 3}
+  success: {fileID: 21300000, guid: 84e51b5fba01536449e00c94a3c2fe81, type: 3}
+  fail: {fileID: 21300000, guid: 36953f0b360df394e912b5cd41eba470, type: 3}
+  greetingLines:
+  - "Hey, I\u2019m in one of those moods where a drink could save the whole night"
+  - "Think you\u2019re up for that challenge?"
+  - Long day. Entertain me with something good
+  - Or at least distract me
+  farewellSuccessLines:
+  - Now that hit exactly the spot!
+  - "Perfect! I\u2019m actually leaving here in a better mood than I came in"
+  - "Nice work. You\u2019ve earned another visit from me"
+  farewellFailLines:
+  - "Hm\u2026 not quite what I needed. But hey, can\u2019t win every round"
+  - "I\u2019ll pretend this was fine, but\u2026 yeah, not your best"
+  - "\u201CNext time, hit me harder. This one felt a bit empty"
